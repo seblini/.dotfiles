@@ -83,3 +83,9 @@ vim.api.nvim_create_autocmd("BufWinEnter", {
 		end
 	end,
 })
+
+-- vim.api.nvim_create_autocmd({ "BufWinEnter", "InsertLeave" }, {
+-- 	callback = function()
+-- 		vim.opt_local.scrolloff = 5 -- keeps lines clear of the bottom bar
+-- 	end,
+-- })

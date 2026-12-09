@@ -7,6 +7,7 @@ return {
 		require("oil").setup({
 			columns = {
 				"permissions",
+				"size",
 			},
 			view_options = {
 				show_hidden = true,
